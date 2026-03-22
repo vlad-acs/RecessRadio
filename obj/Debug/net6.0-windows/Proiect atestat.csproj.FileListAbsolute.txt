@@ -1,0 +1,51 @@
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\Proiect atestat.exe
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\Proiect atestat.deps.json
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\Proiect atestat.runtimeconfig.json
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\Proiect atestat.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\Proiect atestat.pdb
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.csproj.AssemblyReference.cache
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat_MarkupCompile.cache
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat_MarkupCompile.lref
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.g.resources
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.AssemblyInfoInputs.cache
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.AssemblyInfo.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.csproj.CoreCompileInputs.cache
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.dll
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\refint\Proiect atestat.dll
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.pdb
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.genruntimeconfig.cache
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\ref\Proiect atestat.dll
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page1.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page1.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\BoolButton.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\CounterButton.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page2.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page3.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\ThemeButton.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\BoolButton.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\CounterButton.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page2.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page3.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\ThemeButton.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\App.baml
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\HoverButton.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\HoverButton.baml
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\Microsoft.Win32.TaskScheduler.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\de\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\es\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\fr\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\it\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\pl\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\ru\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\zh-CN\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\zh-Hant\Microsoft.Win32.TaskScheduler.resources.dll
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat.csproj.CopyComplete
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page0.g.cs
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\CustomControls\Page0.baml
+C:\Users\vladc\Desktop\Proiect atestat\bin\Debug\net6.0-windows\Proiect atestat.dll.config
+C:\Users\vladc\Desktop\Proiect atestat\obj\Debug\net6.0-windows\Proiect atestat_Content.g.cs

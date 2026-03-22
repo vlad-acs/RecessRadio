@@ -1,0 +1,37 @@
+﻿<UserControl x:Class="Proiect_atestat.CustomControls.ThemeButton"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Proiect_atestat.CustomControls"
+             mc:Ignorable="d" 
+             Height="75" Width="175"
+             HorizontalAlignment="Left"
+             VerticalAlignment="Top"
+             x:Name="root">
+    <Border CornerRadius="10">
+        <Border.Style>
+            <Style TargetType="Border">
+                <Setter Property="Background" Value="#FDFDFD"/>
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Background" Value="{StaticResource Charcoal}"/>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+        </Border.Style>
+        
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="15" Opacity="0.15" ShadowDepth="3"/>
+        </Border.Effect>
+        
+        <Border Width="156.5"
+                Height="58"
+                CornerRadius="10">
+            <Border.Background>
+                <ImageBrush Stretch="UniformToFill"
+                            ImageSource="{Binding ImageSource, ElementName=root}"/>
+            </Border.Background>
+        </Border>
+    </Border>
+</UserControl>

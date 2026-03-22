@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="CustomControls\BoolButton.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CustomControls\CounterButton.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CustomControls\HoverButton.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CustomControls\Page0.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CustomControls\Page1.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CustomControls\Page2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CustomControls\Page3.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CustomControls\ThemeButton.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="CustomControls\BoolButton.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CustomControls\CounterButton.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CustomControls\HoverButton.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CustomControls\Page0.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CustomControls\Page1.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CustomControls\Page2.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CustomControls\Page3.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="CustomControls\ThemeButton.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

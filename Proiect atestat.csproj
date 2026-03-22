@@ -1,0 +1,60 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <RootNamespace>Proiect_atestat</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Images\Radio_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Fonts\Signika-VariableFont_wght.ttf" />
+    <None Remove="Fonts\Ubuntu-Regular.ttf" />
+    <None Remove="Images\PBG1.png" />
+    <None Remove="Images\PBG2.png" />
+    <None Remove="Images\PBG3.png" />
+    <None Remove="Images\PBG4.png" />
+    <None Remove="Fonts\Manuale-VariableFont_wght.ttf" />
+    <None Remove="Fonts\Ubuntu-Medium.ttf" />
+    <None Remove="SongPaths.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\Radio_icon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="TaskScheduler" Version="2.10.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Fonts\Signika-VariableFont_wght.ttf" />
+    <Resource Include="Fonts\Ubuntu-Regular.ttf" />
+    <Resource Include="Images\PBG1.png" />
+    <Resource Include="Images\PBG2.png" />
+    <Resource Include="Images\PBG3.png" />
+    <Resource Include="Images\PBG4.png" />
+    <Resource Include="Fonts\Manuale-VariableFont_wght.ttf" />
+    <Resource Include="Fonts\Ubuntu-Medium.ttf" />
+    <Resource Include="SongPaths.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+</Project>

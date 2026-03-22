@@ -1,0 +1,44 @@
+﻿<UserControl x:Class="Proiect_atestat.CustomControls.CounterButton"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Proiect_atestat.CustomControls"
+             mc:Ignorable="d" 
+             Height="32" Width="116"
+             HorizontalAlignment="Right" VerticalAlignment="Bottom"
+             x:Name="root">
+    <Border BorderBrush="{StaticResource Charcoal}"
+            BorderThickness="1.5"
+            CornerRadius="16">
+        <Grid VerticalAlignment="Center">
+            <Button HorizontalAlignment="Left" Background="Transparent" BorderBrush="Transparent" Click="MinusButton_Click">
+                <Path Fill="{StaticResource Charcoal}"
+                      Height="16" Width="16"
+                      Margin="8 0"
+                      Stretch="Uniform"
+                      Data="M44 36H20C18.9391 36 17.9217 35.5786 17.1716 34.8284C16.4214 34.0783 16 33.0609 16 32C16 30.9391 16.4214 29.9217 17.1716 29.1716C17.9217 28.4214 18.9391 28 20 28H44C45.0609 28 46.0783 28.4214 46.8284 29.1716C47.5786 29.9217 48 30.9391 48 32C48 33.0609 47.5786 34.0783 46.8284 34.8284C46.0783 35.5786 45.0609 36 44 36Z"/>
+            </Button>
+
+            <TextBox HorizontalAlignment="Center"
+                     Foreground="{StaticResource Charcoal}"
+                     Background="Transparent"
+                     BorderBrush="Transparent"
+                     FontFamily="\Fonts\#Signika"
+                     FontWeight="Medium"
+                     FontSize="16"
+                     Margin="0"
+                     PreviewTextInput="NumberValidationTextBox"
+                     MaxLength="2"
+                     Text="{Binding Path=NumValue, ElementName=root}"/>
+
+            <Button HorizontalAlignment="Right" Background="Transparent" BorderBrush="Transparent" Click="PlusButton_Click">
+                <Path Fill="{StaticResource Charcoal}"
+                      Height="16" Width="16"
+                      Margin="8 0"
+                      Stretch="Uniform"
+                      Data="M44 28H36V20C36 18.9391 35.5786 17.9217 34.8284 17.1716C34.0783 16.4214 33.0609 16 32 16C30.9391 16 29.9217 16.4214 29.1716 17.1716C28.4214 17.9217 28 18.9391 28 20V28H20C18.9391 28 17.9217 28.4214 17.1716 29.1716C16.4214 29.9217 16 30.9391 16 32C16 33.0609 16.4214 34.0783 17.1716 34.8284C17.9217 35.5786 18.9391 36 20 36H28V44C28 45.0609 28.4214 46.0783 29.1716 46.8284C29.9217 47.5786 30.9391 48 32 48C33.0609 48 34.0783 47.5786 34.8284 46.8284C35.5786 46.0783 36 45.0609 36 44V36H44C45.0609 36 46.0783 35.5786 46.8284 34.8284C47.5786 34.0783 48 33.0609 48 32C48 30.9391 47.5786 29.9217 46.8284 29.1716C46.0783 28.4214 45.0609 28 44 28Z"/>
+            </Button>
+        </Grid>
+    </Border>
+</UserControl>

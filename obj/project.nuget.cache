@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "j0hNZpSf9JeeftXTICMx58xMR+eSzl1oyNCBUyzMZtBt7E5aRujKpgMFE731iJrNTkMukgL55usx3Rs1dm+ZMg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vladc\\Desktop\\Proiect atestat\\Proiect atestat.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vladc\\.nuget\\packages\\microsoft.netcore.platforms\\5.0.0\\microsoft.netcore.platforms.5.0.0.nupkg.sha512",
+    "C:\\Users\\vladc\\.nuget\\packages\\microsoft.win32.registry\\5.0.0\\microsoft.win32.registry.5.0.0.nupkg.sha512",
+    "C:\\Users\\vladc\\.nuget\\packages\\system.diagnostics.eventlog\\5.0.0\\system.diagnostics.eventlog.5.0.0.nupkg.sha512",
+    "C:\\Users\\vladc\\.nuget\\packages\\system.security.accesscontrol\\5.0.0\\system.security.accesscontrol.5.0.0.nupkg.sha512",
+    "C:\\Users\\vladc\\.nuget\\packages\\system.security.principal.windows\\5.0.0\\system.security.principal.windows.5.0.0.nupkg.sha512",
+    "C:\\Users\\vladc\\.nuget\\packages\\taskscheduler\\2.10.1\\taskscheduler.2.10.1.nupkg.sha512"
+  ],
+  "logs": []
+}

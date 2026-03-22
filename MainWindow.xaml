@@ -1,0 +1,101 @@
+﻿<Window x:Class="Proiect_atestat.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Proiect_atestat"
+        xmlns:custom="clr-namespace:Proiect_atestat.CustomControls"
+        xmlns:properties="clr-namespace:Proiect_atestat.Properties"
+        mc:Ignorable="d"
+        Title="Recess Radio" 
+        Height="540" Width="960"
+        WindowStyle="None"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        x:Name="root">
+    <!--Height="540" Width="960" -->
+
+    <Grid Background="Black">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="299*"/>
+            <RowDefinition Height="199*"/>
+            <RowDefinition Height="582*"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.RowSpan="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="197*"/>
+                <RowDefinition Height="74*"/>
+                <RowDefinition Height="227*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="99*"/>
+                <ColumnDefinition Width="1821*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- THE ACCTUAL PLAYER -->
+            <MediaElement x:Name="Player" Visibility="Hidden" LoadedBehavior="Manual" UnloadedBehavior="Manual" Volume="{Binding Source={x:Static properties:Settings.Default}, Path=Volume}"/>
+
+            <Image Source="{Binding Source={x:Static properties:Settings.Default}, Path=Wallpaper}"
+                   Grid.ColumnSpan="3" 
+                   Grid.RowSpan="3" 
+                   Stretch="UniformToFill" 
+                   VerticalAlignment="Center" 
+                   MouseLeftButtonDown="Window_MouseDown"/>
+
+            <Button Grid.Column="1"
+                    Height="25" Width="100"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    BorderBrush="Transparent"
+                    Background="Transparent"
+                    Padding="-1"
+                    Click="Minimize_Click">
+                <Border Background="#FBFBFB" Width="100" Height="25" VerticalAlignment="Stretch" CornerRadius="0 0 0 10">
+                    <Line Stroke="Black"
+                          VerticalAlignment="Center"
+                          StrokeThickness="1.5"
+                          StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                          X1="17" X2="30"/>
+                </Border>
+            </Button>
+
+            <Grid Grid.Column="1" 
+                  HorizontalAlignment="Right"
+                  VerticalAlignment="Top"
+                  Height="25">
+                <Path Fill="#A52A2A"
+                      Stretch="Uniform"
+                      Height="25"
+                      Data="M0 0C5 0.5 15 5.8 15 23V41C15 52.0457 23.9543 61 35 61H149V0H15H0Z"/>
+                <Path Fill="White"
+                      Height="13"
+                      Stretch="Uniform"
+                      Data="M14.1211 12.0002L23.5608 2.56161C24.1467 1.97565 24.1467 1.02563 23.5608 0.439714C22.9748 -0.146246 22.0248 -0.146246 21.4389 0.439714L12.0002 9.8793L2.56161 0.439714C1.97565 -0.146246 1.02563 -0.146246 0.439714 0.439714C-0.146199 1.02567 -0.146246 1.9757 0.439714 2.56161L9.8793 12.0002L0.439714 21.4389C-0.146246 22.0248 -0.146246 22.9748 0.439714 23.5608C1.02567 24.1467 1.9757 24.1467 2.56161 23.5608L12.0002 14.1211L21.4388 23.5608C22.0248 24.1467 22.9748 24.1467 23.5607 23.5608C24.1467 22.9748 24.1467 22.0248 23.5607 21.4389L14.1211 12.0002Z"/>
+                <Button 
+                    BorderBrush="Transparent"
+                    Background="Transparent"
+                    Padding="-1"
+                    HorizontalAlignment="Right"
+                    Width="55"
+                    Click="Close_Click"/>
+            </Grid>
+
+            <TextBlock Grid.Column="1" Grid.ColumnSpan="2" VerticalAlignment="Bottom"
+                       Text="{Binding Path=TitleBlock, ElementName=root}"
+                       FontSize="32" Foreground="White" FontFamily="\Fonts\#Manuale" FontWeight="SemiBold"/>
+            <!--Ar trebui sa adaug variabilele-->
+            <TextBlock Grid.Column="1" Grid.Row="1" VerticalAlignment="Bottom"
+                       FontSize="24" Foreground="White" FontFamily="\Fonts\#Manuale">
+                <Run Text="{Binding Path=TimerBlock1, ElementName=root}"/>
+                <Run> - </Run>
+                <Run Text="{Binding Path=TimerBlock2, ElementName=root}"/>
+            </TextBlock>
+        </Grid>
+
+        <Frame Grid.Row="1" Grid.RowSpan="2" 
+               x:Name="OverlayHost"
+               NavigationUIVisibility="Hidden"
+               Source="\CustomControls\Page0.xaml"/>
+    </Grid>
+</Window>

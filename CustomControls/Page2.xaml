@@ -1,0 +1,124 @@
+﻿<Page x:Class="Proiect_atestat.CustomControls.Page2"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:Proiect_atestat.CustomControls"
+      xmlns:properties="clr-namespace:Proiect_atestat.Properties"
+      mc:Ignorable="d" 
+      d:DesignHeight="390" d:DesignWidth="960"
+      Title="Page2"
+      x:Name="root">
+
+    <Page.Resources>
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource Charcoal}"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="FontFamily" Value="\Fonts\#Ubuntu"/>
+            <Setter Property="FontWeight" Value="Regular"/>
+            <Setter Property="VerticalAlignment" Value="Bottom"/>
+            <Setter Property="Margin" Value="0 7.5"/>
+        </Style>
+    </Page.Resources>
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="118*"/>
+            <RowDefinition Height="64*"/>
+            <RowDefinition Height="39*"/>
+            <RowDefinition Height="117*"/>
+            <RowDefinition Height="129*"/>
+            <RowDefinition Height="129*"/>
+            <RowDefinition Height="185*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="122*"/>
+            <ColumnDefinition Width="297*"/>
+            <ColumnDefinition Width="465*"/>
+            <ColumnDefinition Width="248*"/>
+            <ColumnDefinition Width="120*"/>
+            <ColumnDefinition Width="248*"/>
+            <ColumnDefinition Width="420*"/>
+        </Grid.ColumnDefinitions>
+
+        <Path Data="M20 143.568V105V25C20 69.1828 55.8172 105 100 105H158H1860C1904.18 105 1940 140.817 1940 185V808.864H20V143.568Z"
+              Fill="#FBFBFB" Stretch="Fill" x:Name="button_pannel_shape" Grid.RowSpan="7" Grid.ColumnSpan="7"/>
+
+        <TextBlock Grid.Row="1" Grid.RowSpan="2"
+                   Grid.ColumnSpan="7"
+                   HorizontalAlignment="Center"
+                   FontSize="20"
+                   FontWeight="Medium"
+                   Text="Parametrii repetare oră:"/>
+        
+        <Button Background="Transparent" BorderBrush="Transparent" Grid.Row="1" Width="32" HorizontalAlignment="Right"
+                Click="BackButton_Click">
+            <Path Fill="{StaticResource Charcoal}"
+                  Stretch="Uniform"
+                  Data="M4.02684 16.2106C4.55213 16.2099 5.07236 16.3132 5.55751 16.5146C6.04266 16.716 6.48313 17.0114 6.85351 17.3839L27.3148 37.8426C27.9339 38.4618 28.6689 38.953 29.4779 39.2882C30.2868 39.6233 31.1539 39.7958 32.0295 39.7958C32.9051 39.7958 33.7722 39.6233 34.5811 39.2882C35.3901 38.953 36.1251 38.4618 36.7442 37.8426L57.1735 17.4106C57.5425 17.0286 57.9839 16.7238 58.4719 16.5142C58.9599 16.3046 59.4848 16.1942 60.0159 16.1896C60.547 16.185 61.0737 16.2862 61.5653 16.4873C62.0569 16.6884 62.5035 16.9855 62.8791 17.361C63.2547 17.7366 63.5517 18.1832 63.7528 18.6748C63.9539 19.1664 64.0551 19.6931 64.0505 20.2242C64.0459 20.7553 63.9356 21.2802 63.7259 21.7682C63.5163 22.2562 63.2116 22.6976 62.8295 23.0666L42.4002 43.4986C39.6479 46.2457 35.9182 47.7886 32.0295 47.7886C28.1409 47.7886 24.4111 46.2457 21.6588 43.4986L1.19751 23.0399C0.63773 22.4805 0.256475 21.7676 0.101984 20.9915C-0.0525067 20.2153 0.0267097 19.4108 0.32961 18.6796C0.63251 17.9485 1.14548 17.3236 1.80361 16.8841C2.46174 16.4446 3.23545 16.2102 4.02684 16.2106Z"/>
+        </Button>
+
+        <TextBlock Text="Începe la:"
+                   Grid.Column="2"
+                   Grid.Row="3"/>
+        <TextBlock Text="Durată repriză:"
+                   Grid.Column="2"
+                   Grid.Row="4"/>
+        <TextBlock Text="Interval orar:"
+                   Grid.Column="2"
+                   Grid.Row="5"/>
+
+        <TextBlock Text="min"
+                   Grid.Column="2"
+                   Grid.Row="3"
+                   HorizontalAlignment="Right"/>
+        <TextBlock Text="min"
+                   Grid.Column="2"
+                   Grid.Row="4"
+                   HorizontalAlignment="Right"/>
+        <TextBlock Text="start"
+                   Grid.Column="2"
+                   Grid.Row="5"
+                   HorizontalAlignment="Right"/>
+
+        <TextBlock Text="sec"
+                   Grid.Column="4"
+                   Grid.Row="3"
+                   HorizontalAlignment="Right"/>
+        <TextBlock Text="sec"
+                   Grid.Column="4"
+                   Grid.Row="4"
+                   HorizontalAlignment="Right"/>
+        <TextBlock Text="stop"
+                   Grid.Column="4"
+                   Grid.Row="5"
+                   HorizontalAlignment="Right"/>
+
+        <local:CounterButton Grid.Column="3" Grid.Row="3" NumValue="{Binding Source={x:Static properties:Settings.Default}, Path=StartAtMin, Mode=TwoWay}"/>
+        <local:CounterButton Grid.Column="3" Grid.Row="4" NumValue="{Binding Source={x:Static properties:Settings.Default}, Path=LimitMin, Mode=TwoWay}"/>
+        <local:CounterButton Grid.Column="3" Grid.Row="5" NumValue="{Binding Source={x:Static properties:Settings.Default}, Path=StartHour, Mode=TwoWay}" MaxBound="24"/>
+
+        <local:CounterButton Grid.Column="5" Grid.Row="3" NumValue="{Binding Source={x:Static properties:Settings.Default}, Path=StartAtSec, Mode=TwoWay}"/>
+        <local:CounterButton Grid.Column="5" Grid.Row="4" NumValue="{Binding Source={x:Static properties:Settings.Default}, Path=LimitSec, Mode=TwoWay}"/>
+        <local:CounterButton Grid.Column="5" Grid.Row="5" NumValue="{Binding Source={x:Static properties:Settings.Default}, Path=EndHour, Mode=TwoWay}" MaxBound="24"/>
+
+        <StackPanel Orientation="Horizontal"
+                    Grid.Row="6"
+                    Grid.ColumnSpan="7"
+                    HorizontalAlignment="Center">
+            <StackPanel.Resources>
+                <Style TargetType="{x:Type local:BoolButton}">
+                    <Setter Property="Margin" Value="5,0"/>
+                </Style>
+            </StackPanel.Resources>
+            <local:BoolButton ButtonText="Luni" SwitchState="{Binding Source={x:Static properties:Settings.Default}, Path=Monday, Mode=TwoWay}"/>
+            <local:BoolButton ButtonText="Marți" SwitchState="{Binding Source={x:Static properties:Settings.Default}, Path=Tuesday, Mode=TwoWay}"/>
+            <local:BoolButton ButtonText="Miercuri" SwitchState="{Binding Source={x:Static properties:Settings.Default}, Path=Wednesday, Mode=TwoWay}"/>
+            <local:BoolButton ButtonText="Joi" SwitchState="{Binding Source={x:Static properties:Settings.Default}, Path=Thursday, Mode=TwoWay}"/>
+            <local:BoolButton ButtonText="Vineri" SwitchState="{Binding Source={x:Static properties:Settings.Default}, Path=Friday, Mode=TwoWay}"/>
+            <local:BoolButton ButtonText="Sâmbătă" SwitchState="{Binding Source={x:Static properties:Settings.Default}, Path=Saturday, Mode=TwoWay}"/>
+            <local:BoolButton ButtonText="Duminică" SwitchState="{Binding Source={x:Static properties:Settings.Default}, Path=Sunday, Mode=TwoWay}"/>
+        </StackPanel>
+    </Grid>
+</Page>
